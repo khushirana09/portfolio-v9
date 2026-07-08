@@ -1,0 +1,82 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects — Khushi Rana</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/projects.css">
+</head>
+
+<body>
+    <div id="sbg"></div>
+    <div class="orb" id="o1"></div>
+    <div class="orb" id="o2"></div>
+    <div class="orb" id="o3"></div>
+    <div class="orb" id="o4"></div>
+    <div id="dot"></div>
+    <div id="ring"></div>
+
+    <nav>
+        <a href="index.html" class="n-logo">khushi<span>.</span>rana</a>
+        <a href="index.html" class="n-back">← Back to Portfolio</a>
+    </nav>
+
+    <div class="page-head">
+        <div class="ph-eyebrow">All Projects</div>
+        <h1 class="ph-title">Every project<br><em>I've shipped.</em></h1>
+        <p class="ph-sub">From live production eCommerce platforms to personal side-projects — real code, real impact,
+            real metrics.</p>
+    </div>
+
+    <div class="filter-row">
+        <button class="ftab active" data-filter="all">All</button>
+        <button class="ftab" data-filter="ecommerce">eCommerce</button>
+        <button class="ftab" data-filter="react">React</button>
+        <button class="ftab" data-filter="fullstack">Full Stack</button>
+        <button class="ftab" data-filter="client">Client Work</button>
+    </div>
+
+    <div class="proj-grid" id="proj-grid"></div>
+
+    <!-- MODAL -->
+    <div id="modal-overlay" role="dialog" aria-modal="true">
+        <div id="modal">
+            <div id="modal-strip">
+                <div id="modal-strip-orb"></div>
+                <button id="modal-close" aria-label="Close">✕</button>
+                <div id="modal-live-badge">● Live</div>
+                <div id="modal-strip-num"></div>
+            </div>
+            <div id="modal-body">
+                <div id="modal-cat"></div>
+                <h2 id="modal-name"></h2>
+                <p id="modal-tagline"></p>
+                <div class="mdivider"></div>
+                <div class="mst">Overview</div>
+                <p id="modal-desc"></p>
+                <div class="mst">Impact</div>
+                <div id="modal-impact"></div>
+                <div class="mst">Tech Stack</div>
+                <div id="modal-pills"></div>
+                <div class="modal-btns" id="modal-btns"></div>
+            </div>
+            <div class="modal-nav">
+                <button class="mnav-btn" id="prev-btn">← Previous</button>
+                <button class="mnav-btn" id="next-btn">Next →</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="fl">© 2025 Khushi Rana — Frontend Developer</div>
+        <div class="fr">react · ecommerce · performance</div>
+    </footer>
+
+    <script src="assets/js/projects.js"></script>
+</body>
+
+</html>

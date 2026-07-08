@@ -1,0 +1,518 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khushi Rana — Frontend Developer</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+
+<body>
+
+    <div id="bar"></div>
+    <div id="dot"></div>
+    <div id="ring"></div>
+
+    <!-- ══ PRELOADER ══ -->
+    <div id="loader">
+        <div class="l-orb" id="lo1"></div>
+        <div class="l-orb" id="lo2"></div>
+        <div id="l-stage">
+            <div id="l-line1"></div>
+            <div id="l-divider"></div>
+            <div id="l-line2"></div>
+            <div id="l-tagline">Frontend Developer · React.js · eCommerce</div>
+        </div>
+        <div id="l-curtain"></div>
+    </div>
+
+    <div id="sbg"></div>
+    <div class="orb" id="o1"></div>
+    <div class="orb" id="o2"></div>
+    <div class="orb" id="o3"></div>
+    <div class="orb" id="o4"></div>
+
+    <!-- ══ NAV ══ -->
+    <nav id="nav">
+        <div class="n-logo">khushi<span class="dot">.</span>rana</div>
+        <ul class="n-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#orbit-sec">Skills</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="n-open"><span class="ndot"></span>Open to Work</div>
+    </nav>
+
+    <!-- ══ HERO ══ -->
+    <section id="hero">
+        <div class="hero-orb ho1"></div>
+        <div class="hero-orb ho2"></div>
+        <div class="hero-orb ho3"></div>
+        <div class="hero-orb ho4"></div>
+        <div class="hero-orb ho5"></div>
+
+        <div class="hf-p" data-depth="18" style="top:16%;left:7%">
+            <div class="hf hf-ring c" style="width:58px;height:58px;animation-delay:0s"></div>
+        </div>
+        <div class="hf-p" data-depth="26" style="top:10%;left:5.5%">
+            <div class="hf hf-dot" style="width:8px;height:8px;background:var(--coral);animation-delay:.4s"></div>
+        </div>
+        <div class="hf-p" data-depth="22" style="top:19%;right:11%">
+            <div class="hf hf-shape" style="width:28px;height:28px;animation-delay:.6s">
+                <svg viewBox="0 0 24 24" width="28" height="28">
+                    <path d="M12 1l2.6 7.2L22 11l-7.4 2.8L12 21l-2.6-7.2L2 11l7.4-2.8z" fill="var(--coral)"
+                        opacity=".85" />
+                </svg>
+            </div>
+        </div>
+        <div class="hf-p" data-depth="14" style="bottom:24%;right:7%">
+            <div class="hf hf-ring" style="width:36px;height:36px;animation-delay:2s"></div>
+        </div>
+        <div class="hf-p" data-depth="30" style="top:40%;right:22%">
+            <div class="hf hf-shape" style="width:22px;height:22px;animation-delay:1.4s">
+                <svg viewBox="0 0 24 24" width="22" height="22">
+                    <path d="M4 20c0-9 6-16 16-16-1 9-7 16-16 16z" fill="var(--green)" opacity=".8" />
+                    <path d="M4 20c4-4 8-8 14-14" stroke="rgba(240,235,224,.6)" stroke-width="1" />
+                </svg>
+            </div>
+        </div>
+        <div class="hf-p" data-depth="20" style="bottom:17%;left:12%">
+            <div class="hf hf-dot" style="width:7px;height:7px;background:var(--green);animation-delay:.8s"></div>
+        </div>
+        <div class="hf-p" data-depth="12" style="top:46%;left:4%">
+            <div class="hf hf-ring c" style="width:22px;height:22px;animation-delay:1.2s"></div>
+        </div>
+        <div class="hf-p" data-depth="24" style="bottom:34%;left:22%">
+            <div class="hf hf-shape" style="width:18px;height:18px;animation-delay:2.4s">
+                <svg viewBox="0 0 24 24" width="18" height="18">
+                    <path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8z" fill="#9bc4d8" opacity=".85" />
+                </svg>
+            </div>
+        </div>
+        <div class="hf-p" data-depth="16" style="top:12%;right:32%">
+            <div class="hf hf-blob"
+                style="width:64px;height:64px;background:radial-gradient(circle,rgba(196,160,68,.5),transparent 70%);animation-delay:1s">
+            </div>
+        </div>
+
+        <div class="exp-ring" aria-hidden="true">
+            <div class="exp-ctr">Core</div>
+            <div class="exp-node" style="--ed:0s">
+                <div class="exp-bg" style="background:radial-gradient(135deg,#d4603a,#b04020)"></div>
+                <div class="exp-lb">React</div>
+            </div>
+            <div class="exp-node" style="--ed:-4.3s">
+                <div class="exp-bg" style="background:radial-gradient(135deg,#9bc4d8,#6898b4)"></div>
+                <div class="exp-lb">UI/UX</div>
+            </div>
+            <div class="exp-node" style="--ed:-8.6s">
+                <div class="exp-bg" style="background:radial-gradient(135deg,#8fae5a,#6a8a38)"></div>
+                <div class="exp-lb">QA</div>
+            </div>
+        </div>
+
+        <div class="hero-meta-top">
+            <span class="hmt">Frontend Developer</span>
+            <span class="hmt">React.js · eCommerce UI</span>
+            <span class="hmt">Punjab, India</span>
+        </div>
+
+        <p class="hero-sentence">
+            <span class="hero-sentence-inner">I <span class="hs-photo" id="hs-photo"><img id="hero-inline-photo"
+                        src="assets/images/image.png" alt="Khushi" onerror="this.style.display='none'" />
+                    <svg id="hs-ph-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="8" r="4" stroke="rgba(26,26,20,.45)" stroke-width="1.5" />
+                        <path d="M4 20c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="rgba(26,26,20,.45)" stroke-width="1.5"
+                            stroke-linecap="round" />
+                    </svg>
+                </span> build <span class="hs-accent">fast,</span> beautiful eCommerce UIs for brands <span
+                    class="hs-icon">💻</span> that want to <span class="hs-green">convert</span> — not just look
+                good.</span>
+        </p>
+
+        <div class="hero-bottom-row">
+            <div class="hero-btns">
+                <a href="#work" class="b-fill">View My Work</a>
+                <a href="#contact" class="b-out">Hire Me →</a>
+            </div>
+            <div class="hero-clock-box">
+                <div id="clock-time">00:00:00</div>
+                <div id="clock-date">—</div>
+            </div>
+        </div>
+
+        <div class="hero-scroll-line">
+            <div class="hsl-bar"></div>
+            Scroll
+        </div>
+    </section>
+
+    <div class="mband">
+        <div class="mtrack">
+            <span class="mi">React.js<span class="mdx"></span></span>
+            <span class="mi">TypeScript<span class="mdx"></span></span>
+            <span class="mi">Next.js<span class="mdx"></span></span>
+            <span class="mi">Tailwind CSS<span class="mdx"></span></span>
+            <span class="mi">Magento 2<span class="mdx"></span></span>
+            <span class="mi">Node.js<span class="mdx"></span></span>
+            <span class="mi">Core Web Vitals<span class="mdx"></span></span>
+            <span class="mi">REST APIs<span class="mdx"></span></span>
+            <span class="mi">Vue.js<span class="mdx"></span></span>
+            <span class="mi">Socket.IO<span class="mdx"></span></span>
+            <span class="mi">React.js<span class="mdx"></span></span>
+            <span class="mi">TypeScript<span class="mdx"></span></span>
+            <span class="mi">Next.js<span class="mdx"></span></span>
+            <span class="mi">Tailwind CSS<span class="mdx"></span></span>
+            <span class="mi">Magento 2<span class="mdx"></span></span>
+            <span class="mi">Node.js<span class="mdx"></span></span>
+            <span class="mi">Core Web Vitals<span class="mdx"></span></span>
+            <span class="mi">REST APIs<span class="mdx"></span></span>
+        </div>
+    </div>
+
+    <section id="about" class="card-sec">
+        <div class="card-inner">
+            <div>
+                <div class="sec-pill"><span class="sp-dot"></span>About Me</div>
+                <h2 class="sec-h">Code that <em>ships.</em><br>Results that last.</h2>
+                <div class="about-body">
+                    <p>I'm a <strong>results-driven Frontend Developer</strong> with a rare triple edge — UI design, QA
+                        engineering, and production React development all in one person.</p>
+                    <p>I catch bugs before they're written, design with performance baked in, and ship code that works
+                        on every
+                        device from day one.</p>
+                    <p><strong>Open to Remote / India roles. Available immediately.</strong></p>
+                </div>
+            </div>
+            <div>
+                <div class="exp-list">
+                    <div class="ei item-anim" data-d="1"><span class="ei-n">01</span>
+                        <div>
+                            <div class="ei-role">Frontend Developer</div>
+                            <div class="ei-co">Golfoy India · Panchkula</div>
+                        </div>
+                        <div class="ei-yr">2022→Now</div>
+                    </div>
+                    <div class="ei item-anim" data-d="2"><span class="ei-n">02</span>
+                        <div>
+                            <div class="ei-role">Manual QA Tester</div>
+                            <div class="ei-co">NXPRO · Chandigarh</div>
+                        </div>
+                        <div class="ei-yr">2021–22</div>
+                    </div>
+                    <div class="ei item-anim" data-d="3"><span class="ei-n">03</span>
+                        <div>
+                            <div class="ei-role">Web Designer</div>
+                            <div class="ei-co">NXPRO · Chandigarh</div>
+                        </div>
+                        <div class="ei-yr">2019–21</div>
+                    </div>
+                    <div class="ei item-anim" data-d="4"><span class="ei-n">04</span>
+                        <div>
+                            <div class="ei-role">BCA — Computer Applications</div>
+                            <div class="ei-co">BBK DAV College · Amritsar</div>
+                        </div>
+                        <div class="ei-yr">2015–19</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="orbit-sec" class="card-sec">
+        <div class="card-inner">
+            <div class="sec-pill"><span class="sp-dot"></span>My Craft</div>
+            <h2 class="sec-h">Six skills,<br>one <em>developer.</em></h2>
+            <div id="orbit-wrap">
+                <svg class="orbit-ring-svg" viewBox="0 0 520 520" fill="none">
+                    <circle cx="260" cy="260" r="190" stroke="rgba(30,45,24,.1)" stroke-width="1.5" />
+                    <circle cx="260" cy="260" r="120" stroke="rgba(30,45,24,.06)" stroke-width="1" />
+                </svg>
+                <div class="orbit-center">
+                    <div class="oc-l">Core</div>
+                    <div class="oc-t">Frontend<br>Developer</div>
+                </div>
+                <div class="orbit-node" data-i="0">
+                    <div class="on-bg" style="background:radial-gradient(135deg,#d96845,#c05030)"></div>
+                    <div class="on-label">React<br>Ecosystem</div>
+                </div>
+                <div class="orbit-node" data-i="1">
+                    <div class="on-bg" style="background:radial-gradient(135deg,#9bc4d8,#6fa0b8)"></div>
+                    <div class="on-label">Styling &<br>Animation</div>
+                </div>
+                <div class="orbit-node" data-i="2">
+                    <div class="on-bg" style="background:radial-gradient(135deg,#8fae5a,#6f8e3a)"></div>
+                    <div class="on-label">Performance<br>& SEO</div>
+                </div>
+                <div class="orbit-node" data-i="3">
+                    <div class="on-bg" style="background:radial-gradient(135deg,#cdb8e8,#a98ed0)"></div>
+                    <div class="on-label">Frameworks<br>& TS</div>
+                </div>
+                <div class="orbit-node" data-i="4">
+                    <div class="on-bg" style="background:radial-gradient(135deg,#e0a35a,#c6843a)"></div>
+                    <div class="on-label">eCommerce<br>Platforms</div>
+                </div>
+                <div class="orbit-node" data-i="5">
+                    <div class="on-bg" style="background:radial-gradient(135deg,#5a8ee0,#3a6ac6)"></div>
+                    <div class="on-label">Tools &<br>QA</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metrics" class="card-sec">
+        <div class="card-inner">
+            <div class="sec-pill item-anim" style="margin:0 auto clamp(24px,4vh,40px)"><span
+                    class="sp-dot"></span>Impact
+            </div>
+            <h2 class="sec-h" style="text-align:center">Numbers that<br>speak for <em>themselves.</em></h2>
+            <div class="mgrid">
+                <div class="mc item-anim">
+                    <div class="mc-val"><span class="cnt" data-to="89">0</span></div>
+                    <div class="mc-lbl">Lighthouse Score</div>
+                </div>
+                <div class="mc item-anim" data-d="1">
+                    <div class="mc-val"><span class="cnt" data-to="30">0</span><span class="c">%</span></div>
+                    <div class="mc-lbl">Page Load Reduced</div>
+                </div>
+                <div class="mc item-anim" data-d="2">
+                    <div class="mc-val"><span class="cnt" data-to="18">0</span><span class="c">%</span></div>
+                    <div class="mc-lbl">Cart Abandonment Drop</div>
+                </div>
+                <div class="mc item-anim" data-d="3">
+                    <div class="mc-val"><span class="cnt" data-to="4">0</span><span class="c"> YR</span></div>
+                    <div class="mc-lbl">Production Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="card-sec">
+        <div class="card-inner">
+            <div class="sk-stick">
+                <div class="sec-pill"><span class="sp-dot"></span>Expertise</div>
+                <h2 class="sec-h">The full<br><em>craft.</em></h2>
+                <p class="sk-sub">Design eye. QA discipline. Production React — all in one person.</p>
+            </div>
+            <div>
+                <div class="sk-row item-anim">
+                    <div class="skn">01</div>
+                    <div class="sk-info">
+                        <div class="sk-name">React Ecosystem</div>
+                        <div class="sk-pills"><span class="skt">Hooks</span><span class="skt">Context API</span><span
+                                class="skt">Custom Hooks</span><span class="skt">Code Splitting</span></div>
+                    </div>
+                    <div class="sk-bar">
+                        <div class="sk-fill" style="width:95%"></div>
+                    </div>
+                </div>
+                <div class="sk-row item-anim" data-d="1">
+                    <div class="skn">02</div>
+                    <div class="sk-info">
+                        <div class="sk-name">Styling & Animation</div>
+                        <div class="sk-pills"><span class="skt">Tailwind CSS</span><span
+                                class="skt">Sass/SCSS</span><span class="skt">CSS Animations</span></div>
+                    </div>
+                    <div class="sk-bar">
+                        <div class="sk-fill" style="width:92%"></div>
+                    </div>
+                </div>
+                <div class="sk-row item-anim" data-d="2">
+                    <div class="skn">03</div>
+                    <div class="sk-info">
+                        <div class="sk-name">Performance & SEO</div>
+                        <div class="sk-pills"><span class="skt">Core Web Vitals</span><span
+                                class="skt">Lighthouse</span><span class="skt">Schema Markup</span></div>
+                    </div>
+                    <div class="sk-bar">
+                        <div class="sk-fill" style="width:90%"></div>
+                    </div>
+                </div>
+                <div class="sk-row item-anim" data-d="3">
+                    <div class="skn">04</div>
+                    <div class="sk-info">
+                        <div class="sk-name">Frameworks</div>
+                        <div class="sk-pills"><span class="skt">Next.js</span><span class="skt">TypeScript</span><span
+                                class="skt">Vue.js</span><span class="skt">Node.js</span></div>
+                    </div>
+                    <div class="sk-bar">
+                        <div class="sk-fill" style="width:85%"></div>
+                    </div>
+                </div>
+                <div class="sk-row item-anim" data-d="4">
+                    <div class="skn">05</div>
+                    <div class="sk-info">
+                        <div class="sk-name">eCommerce Platforms</div>
+                        <div class="sk-pills"><span class="skt">Magento 2</span><span class="skt">WordPress</span><span
+                                class="skt">REST APIs</span></div>
+                    </div>
+                    <div class="sk-bar">
+                        <div class="sk-fill" style="width:88%"></div>
+                    </div>
+                </div>
+                <div class="sk-row item-anim" data-d="5">
+                    <div class="skn">06</div>
+                    <div class="sk-info">
+                        <div class="sk-name">Tools & QA</div>
+                        <div class="sk-pills"><span class="skt">Git/GitHub</span><span class="skt">Figma</span><span
+                                class="skt">Jira</span><span class="skt">Manual QA</span></div>
+                    </div>
+                    <div class="sk-bar">
+                        <div class="sk-fill" style="width:93%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="card-sec">
+        <div class="card-inner">
+            <div class="sec-pill"><span class="sp-dot"></span>Selected Work</div>
+            <h2 class="sec-h">Projects that<br>moved the <em>needle.</em></h2>
+            <div>
+                <div class="proj-item item-anim">
+                    <div class="pnum">01</div>
+                    <div class="pbody">
+                        <div class="pname">Golfoy India <a href="#" class="live-badge">● Live</a></div>
+                        <div class="ptag">National eCommerce · Live Production · Daily Traffic</div>
+                        <p class="pdesc">Led frontend on India's premier golf platform. Scalable React component library
+                            (Hooks +
+                            Context API) — delivery accelerated 25%. Mobile-first checkout redesign with direct revenue
+                            impact.</p>
+                        <div class="ptags"><span class="ptag2">React</span><span class="ptag2">Tailwind</span><span
+                                class="ptag2">SCSS</span><span class="ptag2">Magento 2</span><span class="ptag2">REST
+                                APIs</span></div>
+                    </div>
+                    <div class="pscore">
+                        <div class="psv">89</div>
+                        <div class="psl">Lighthouse</div>
+                    </div>
+                </div>
+                <div class="proj-item item-anim" data-d="1">
+                    <div class="pnum">02</div>
+                    <div class="pbody">
+                        <div class="pname">Fleur Store <a href="#" class="live-badge">● Live</a></div>
+                        <div class="ptag">React eCommerce UI · Vercel</div>
+                        <p class="pdesc">Custom useDebounce search, filters, price sort & cart via useContext. Skeleton
+                            loading +
+                            lazy images — 90 Lighthouse in production.</p>
+                        <div class="ptags"><span class="ptag2">React</span><span class="ptag2">Tailwind</span><span
+                                class="ptag2">Context API</span><span class="ptag2">Custom Hooks</span></div>
+                    </div>
+                    <div class="pscore">
+                        <div class="psv">90</div>
+                        <div class="psl">Lighthouse</div>
+                    </div>
+                </div>
+                <div class="proj-item item-anim" data-d="2">
+                    <div class="pnum">03</div>
+                    <div class="pbody">
+                        <div class="pname">ChatApp <a href="#" class="live-badge">● Live</a></div>
+                        <div class="ptag">Full Stack · Real-Time · WebSocket · 99 Commits</div>
+                        <p class="pdesc">Real-time messaging with WebSocket, user auth & fully responsive mobile UI.
+                            Monorepo
+                            architecture — live on Vercel.</p>
+                        <div class="ptags"><span class="ptag2">React</span><span class="ptag2">Node.js</span><span
+                                class="ptag2">Socket.IO</span><span class="ptag2">MongoDB</span></div>
+                    </div>
+                    <div class="pscore">
+                        <div class="psv" style="font-size:clamp(22px,3.5vw,32px);line-height:1.3">Live ↗</div>
+                        <div class="psl">Vercel</div>
+                    </div>
+                </div>
+                <div class="proj-item item-anim" data-d="3">
+                    <div class="pnum">04</div>
+                    <div class="pbody">
+                        <div class="pname">Perfume Essence <a href="#" class="live-badge">● Live</a></div>
+                        <div class="ptag">Luxury eCommerce · Magento 2 · SEO</div>
+                        <p class="pdesc">Luxury fragrance platform with conversion-focused nav, mobile-first layout,
+                            schema markup &
+                            meta SEO strategy.</p>
+                        <div class="ptags"><span class="ptag2">Magento 2</span><span class="ptag2">SCSS</span><span
+                                class="ptag2">Tailwind</span><span class="ptag2">SEO</span></div>
+                    </div>
+                    <div class="pscore">
+                        <div class="psv">92</div>
+                        <div class="psl">Lighthouse</div>
+                    </div>
+                </div>
+            </div>
+            <div class="work-cta item-anim">
+                <a href="projects.html" class="work-more-btn">View More Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="ach" class="card-sec">
+        <div class="card-inner">
+            <div class="sec-pill"><span class="sp-dot"></span>Achievements</div>
+            <h2 class="sec-h">Numbers<br>don't <em>lie.</em></h2>
+            <div class="agrid">
+                <div class="ac item-anim"><span class="ac-i">🏆</span>
+                    <div class="ac-t"><strong>Best Student — Matriculation.</strong> Academic excellence award.</div>
+                </div>
+                <div class="ac item-anim" data-d="1"><span class="ac-i">📉</span>
+                    <div class="ac-t">Reduced bounce rates by <strong>15%</strong> via performance tuning & semantic
+                        HTML across
+                        10+ sites.</div>
+                </div>
+                <div class="ac item-anim" data-d="2"><span class="ac-i">🧪</span>
+                    <div class="ac-t"><strong>100+ test cases</strong> across 15 devices — zero critical production bugs
+                        post-release on every project.</div>
+                </div>
+                <div class="ac item-anim" data-d="3"><span class="ac-i">🔌</span>
+                    <div class="ac-t">Integrated <strong>10 REST APIs</strong> & resolved 50 cross-browser bugs
+                        pre-launch. All
+                        sprints on time.</div>
+                </div>
+                <div class="ac item-anim" data-d="4"><span class="ac-i">🚀</span>
+                    <div class="ac-t">Elevated Lighthouse from <strong>60 → 89</strong> via lazy loading, code splitting
+                        & image
+                        compression.</div>
+                </div>
+                <div class="ac item-anim" data-d="5"><span class="ac-i">👁️</span>
+                    <div class="ac-t"><strong>20 UX gaps</strong> escalated directly into the product roadmap — beyond
+                        standard QA
+                        scope.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="c-orb1"></div>
+        <div class="c-orb2"></div>
+        <div class="c-inner card-sec" style="padding:0">
+            <div class="c-pill">Let's work together</div>
+            <h2 class="ct-h item-anim">Don't<br>be <em>shy.</em></h2>
+            <p class="ct-sub item-anim" data-d="1">Open to remote roles & full-time positions. Available immediately.
+                India or
+                worldwide.</p>
+            <div class="ct-btns item-anim" data-d="2">
+                <a href="mailto:kkrana2337@gmail.com" class="ctb ctb-p">✉ Email Me</a>
+                <a href="https://linkedin.com/in/khushirana6" target="_blank" class="ctb ctb-o">LinkedIn ↗</a>
+                <a href="https://github.com/khushirana09" target="_blank" class="ctb ctb-o">GitHub ↗</a>
+                <a href="https://portfolio-hazel-omega-66.vercel.app" target="_blank" class="ctb ctb-o">Portfolio ↗</a>
+            </div>
+            <div class="ct-info item-anim" data-d="3">
+                <div class="cti">Phone<span>+91 70873 43389</span></div>
+                <div class="cti">Email<span>kkrana2337@gmail.com</span></div>
+                <div class="cti">Location<span>Punjab, India · Remote OK</span></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="fl">© 2025 Khushi Rana — Frontend Developer</div>
+        <div class="fr">react · ecommerce · performance</div>
+    </footer>
+
+    <script src="assets/js/portfolio.js"></script>
+</body>
+
+</html>
