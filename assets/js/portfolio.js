@@ -78,6 +78,29 @@ updateClock(); setInterval(updateClock, 1000);
 const sbg = document.getElementById('sbg');
 const nav = document.getElementById('nav');
 const o1 = document.getElementById('o1'), o2 = document.getElementById('o2'), o3 = document.getElementById('o3'), o4 = document.getElementById('o4');
+const navToggle = document.querySelector('.n-toggle');
+const navLinks = document.getElementById('primary-navigation');
+
+function closeNavMenu() {
+  nav.classList.remove('menu-open');
+  navToggle.setAttribute('aria-expanded', 'false');
+  navToggle.setAttribute('aria-label', 'Open navigation menu');
+}
+
+navToggle.addEventListener('click', () => {
+  const isOpen = nav.classList.toggle('menu-open');
+  navToggle.setAttribute('aria-expanded', String(isOpen));
+  navToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+});
+navLinks.addEventListener('click', (event) => {
+  if (event.target.closest('a')) closeNavMenu();
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') closeNavMenu();
+});
+window.addEventListener('resize', () => {
+  if (window.innerWidth > 680) closeNavMenu();
+});
 
 const palette = [
   { id: 'hero', bg: '#f2ece0', dark: false, o1: 'rgba(217,104,69,.35)', o2: 'rgba(155,196,216,.35)', o3: 'rgba(205,184,232,.3)', o4: 'rgba(143,174,90,.35)' },

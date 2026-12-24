@@ -98,7 +98,28 @@ footer{padding:clamp(16px,2.5vh,24px) clamp(20px,6vw,80px);display:flex;justify-
 .fr{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:rgba(212,96,58,.55);font-family:'Fraunces',serif;font-style:italic}
 
 @media(max-width:580px){
+  nav{padding:12px 18px}
+  .n-back{padding:8px 12px;font-size:12px;letter-spacing:0;white-space:nowrap}
+  .page-head{padding:88px 20px 26px}
+  .ph-title{font-size:clamp(40px,12vw,58px);line-height:.98;letter-spacing:-1.5px}
+  .ph-sub{font-size:14px;line-height:1.7}
+  .filter-row{gap:7px;padding:0 20px;margin-bottom:22px}
+  .ftab{min-height:42px;padding:8px 14px}
+  .proj-grid{grid-template-columns:minmax(0,1fr);gap:14px;padding:0 16px 48px}
+  .pc{border-radius:16px}
+  .pc-body{padding:16px}
+  #modal-overlay{align-items:flex-end;padding:8px}
+  #modal{max-height:calc(100dvh - 16px);border-radius:20px}
+  #modal-strip{height:clamp(130px,22vh,190px);border-radius:20px 20px 0 0}
+  #modal-body{padding:22px 18px 26px}
+  .modal-nav{padding:0 18px 18px}
+  .mnav-btn{padding:9px 13px}
   #modal-impact{grid-template-columns:repeat(2,1fr)}
   .modal-btns{flex-direction:column}
   .mb-fill,.mb-out{justify-content:center;width:100%}
+  footer{align-items:flex-start;flex-direction:column}
+}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
